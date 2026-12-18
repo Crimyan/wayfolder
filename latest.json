@@ -1,11 +1,11 @@
 {
-  "version": "0.3.23",
-  "notes": "- Works with Foldhub, the manager for fold apps: when Foldhub is installed, the \"Update\" button opens Foldhub on Wayfolder's page. Foldhub backs up your data before changing the version and lets you go back to an older one. Without Foldhub, updates work as before\n- New installs take the language and theme from Foldhub until you choose your own in Settings; existing installs keep their settings\n- Wayfolder no longer opens data saved by a newer version of the app (so it can't damage it) and tells you what to do instead\n- Installer: Polish texts on every page\n- Preview panel shows more details: resolution, bit depth, DPI, transparency, power of two, PSD layers and mode, photo EXIF, duration, page count, triangles and more (whatever applies to the file)\n- Google Drive (and other apps) in the right-click menu: their items are read in the background when a folder opens, so a slow answer from Windows no longer drops them; Google Drive items sit right after \"Open…\"\n- Properties: the Windows Properties window works (it showed \"not available\"), with its own menu item and Alt+Enter\n- This PC › Recent: the preview panel has \"Show in folder\"",
-  "pub_date": "2026-12-11T17:34:59Z",
+  "version": "0.3.24",
+  "notes": "- Drag files onto a tab to move them into that tab's folder (Ctrl copies). Hold over a tab for a moment and it opens, so you can drop into the list or a subfolder\n- Drop files onto folders and shortcuts in the left panel to move them there without opening the folder; Ctrl copies, like in Explorer (Shift still copies too)\n- Right-click a folder in the left panel: Open, Open in new tab, Open in new window, Paste, Copy path, Quick access, Show in Explorer, Properties (no more browser menu with Back / Print)\n- \"Open in new window\" also in the folder menu of read-only views",
+  "pub_date": "2026-12-18T10:53:00Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSb3FaMFIvRWJOK0RLUVFhMXFwa0o2bDBuSkxjVmw4RUkvaExORVBxZVdrVXZDem9HWkpRdEplWnBlZEtPRlUvWWl6STRCL3JnQ0lMN2pJZ2VhS3VLdWwwc1lNbWpObkF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDEwNDU2CWZpbGU6V2F5Zm9sZGVyXzAuMy4yM194NjQtc2V0dXAuZXhlCXZlcnNpb246MC4zLjIzCk56T1hZNnBEMzA4ZjhsNHRaSGh3ejh0Zk1NMVFMeEdvTlVNMlZISjlxaFJGa3Y0Q0xGSG5palF0OWRpcXZJMEk4bm5NckZXVlltbjNpbitMSmZ4bkNnPT0K",
-      "url": "https://raw.githubusercontent.com/Crimyan/wayfolder/main/pobierz/Wayfolder_0.3.23_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSb3FaMFIvRWJOK0R6bnpGNEV3YVRSME14d2ZWQUxCSEduS1orZ0hRNXFsdEJnSVhwSEc4a1ZKbUxUYXB5UnZUNk5YZVVHN2EzM014MW5nOTVlNGdabXoxTmphSUl2TUFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTkxMDQ4CWZpbGU6V2F5Zm9sZGVyXzAuMy4yNF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4zLjI0Cm1mUk0yUEVSQm80YU9mcUcwN1VyRnlocHFDaEFPcUlIVTgrM2ljRUxlV0x6VzNGVFNxTkJXditKclRNUC9mQVpxTDJIY1JjZG9FYll3OEYyMnBoNUFBPT0K",
+      "url": "https://raw.githubusercontent.com/Crimyan/wayfolder/main/pobierz/Wayfolder_0.3.24_x64-setup.exe"
     }
   }
 }

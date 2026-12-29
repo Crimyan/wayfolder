@@ -1,11 +1,11 @@
 {
-  "version": "0.3.26",
-  "notes": "- Dragging files from Wayfolder: hold a file over a tab and the tab opens while you are still dragging, so you can drop it into the list or a subfolder (before, this only worked for files dragged from Explorer). Esc cancels and goes back to the tab you started from\n- Folders in the left panel and in the list are highlighted while you drag over them",
-  "pub_date": "2026-12-29T18:19:11Z",
+  "version": "0.3.27",
+  "notes": "- Steam, Chrome and similar apps should no longer go blank under Wayfolder while its right-click menu is open\n- Copying, moving and deleting large files no longer freezes the window: you can keep browsing, and a small message shows that the work is still going. If you close Wayfolder during a copy, it finishes the copy first\n- Moving a file that is open in another program no longer leaves a second copy behind\n- Typing the name of a new folder is no longer interrupted when the folder refreshes\n- Ctrl+Shift+C copies the path, and Ctrl+C copies text selected in the preview panel\n- Smaller fixes: cut and paste inside the same folder, a late right-click menu for the previous file, tabs dragged out to a monitor on the left or above",
+  "pub_date": "2026-12-29T20:10:02Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSb3FaMFIvRWJOK09CWi9LS2dRbGczOCtRL2VFa0prV3FTNkRtVGxOdDQ4VTh3SHpzMER5RXJUYXBCMVd6N2JiNUxmV3ovckNPRE10L0o0S3dIUGNQcmJseFFGVmhES1FjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTY4MzA4CWZpbGU6V2F5Zm9sZGVyXzAuMy4yNl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4zLjI2CjdZZWFNQVlzbzVFakNMMXJ6aUE3NXBFdjdUOGVoTFhjdUVsZDk2VzhZbnJmUE0yenJsdWJPamxwUkJpbzZLN0w0S0FkRnFNS25rRzQwOFV1OHE3S0N3PT0K",
-      "url": "https://raw.githubusercontent.com/Crimyan/wayfolder/main/pobierz/Wayfolder_0.3.26_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSb3FaMFIvRWJOK0N2cGlQdDJjWVV2ZW1yWEtHMG8veHdyMjRKaS9BWFdpTE9WSjNyNmYrdTV5OXdCQ3BQK0xRdUszNlI0LytRUTF0U1ZUMXhjSTk2MEhEYWVIYWh2SmdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTc0OTUwCWZpbGU6V2F5Zm9sZGVyXzAuMy4yN194NjQtc2V0dXAuZXhlCXZlcnNpb246MC4zLjI3ClR2YWQ2TWpwZnVCQVMxRnBXYVRyT0J3cG4zZmwzMkhQVncvNG1SY2lMOGl2VkFOczF5Y1E3UW5kOGFEaStZY0lQSzd5ZzY4RmZFdWpXeG96QkRJVkJBPT0K",
+      "url": "https://raw.githubusercontent.com/Crimyan/wayfolder/main/pobierz/Wayfolder_0.3.27_x64-setup.exe"
     }
   }
 }

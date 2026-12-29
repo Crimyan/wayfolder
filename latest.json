@@ -1,0 +1,11 @@
+{
+  "version": "0.3.25",
+  "notes": "- Drives: a USB stick or external drive shows up in the left panel and on This PC a few seconds after you plug it in, and goes away when you unplug it (before, you had to restart Wayfolder)\n- Folder icons: Desktop, Downloads, Documents, Pictures, Videos, Music and Home have their own icons and colours in Quick access and on This PC. Right-click a folder › \"Change icon…\" to pick one of 24 icons, a colour or your own PNG, ICO or SVG\n- Recent in the left panel: one click shows the file in its folder and selects it for preview, a double click opens it. Switch between Files and Folders next to the heading, and show 5, 10, 15 or 20 items (right-click the heading, or Settings)\n- Preview panel: right-click an image › Copy, then paste it into Discord, Explorer or another app\n- Tabs keep the same width when you move the mouse over them. The pin button can be turned off in Settings › Window (pinning stays in the right-click menu)",
+  "pub_date": "2026-12-29T17:22:51Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSb3FaMFIvRWJOK0ZncThiTDlFb1dSbFQralJXV3V3cHNPbmJGOHBZazJUbW9xWkd3aTdDL2lPRTVHajVsQlJYdUtTWG0zOWV4U09VR2dQbXZ4NFNsemEzY1lTZ25pNUE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTY0OTAzCWZpbGU6V2F5Zm9sZGVyXzAuMy4yNV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4zLjI1CmlKTVJUZ1R2cjRaSTVqSlJjM1hBRjk4ZU9aRHpiZ2NmSXVzQUNBY09aR08rbEhqOG8vTGdkNmNXdHd0eDJyZWd3ZmFvcTBpK25qVWJrMktweHYxZEFnPT0K",
+      "url": "https://raw.githubusercontent.com/Crimyan/wayfolder/main/pobierz/Wayfolder_0.3.25_x64-setup.exe"
+    }
+  }
+}
